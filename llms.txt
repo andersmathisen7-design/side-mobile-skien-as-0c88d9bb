@@ -1,0 +1,15 @@
+# Mobile Skien AS
+
+- Bransje: Reparasjon og vedlikehold av motorvogner
+- Sted: Skien
+- E-post: post@autoxl.no
+- Telefon: 35 69 00 00
+
+## Tjenester
+
+- Service og vedlikehold: Vedlikehold av bilen din, så den fungerer som den skal i hverdagen.
+- Reparasjon: Feil eller skade på bilen? Vi tar reparasjoner i Skien.
+
+## Om nettsiden
+
+Laget av Nettsideferdig (https://nettsideferdig.no/).
